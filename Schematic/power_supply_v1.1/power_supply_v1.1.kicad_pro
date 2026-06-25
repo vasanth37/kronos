@@ -799,7 +799,7 @@
         "uuid": "de152d76-5cb0-45cf-8ce2-73174b10a026"
       }
     ],
-    "used_designators": "",
+    "used_designators": "TP_SRP1,TP_SRN1,C44-45,R13,R48,R50,#PWR9,#PWR42-43",
     "variants": []
   },
   "sheets": [
