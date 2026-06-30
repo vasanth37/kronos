@@ -799,7 +799,7 @@
         "uuid": "de152d76-5cb0-45cf-8ce2-73174b10a026"
       }
     ],
-    "used_designators": "SW1,#FLG10-11,TP_+BAT2,#PWR35,#PWR40-48,C33-34,C37-49,IC5-6,J4-7,R24-26,R32-35,R38-58,TP_+PACK1-2,TP_SRN2,TP_\\-PACK2,TP_SRP2,D7-9,U5",
+    "used_designators": "#PWR12,#PWR35,#FLG7-11,C23,J6",
     "variants": []
   },
   "sheets": [
