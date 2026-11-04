@@ -1,0 +1,21 @@
+(version 1)
+
+(rule "U5 fine-pitch clearance"
+  (condition "(A.intersectsCourtyard('U5') || B.intersectsCourtyard('U5')) && A.Type != 'Zone' && B.Type != 'Zone'")
+  (constraint clearance (min 0.15mm)))
+
+(rule "U2 package pads"
+  (condition "A.memberOfFootprint('U2') && B.memberOfFootprint('U2')")
+  (constraint clearance (min 0.25mm)))
+
+(rule "U2 pin escape tracks"
+  (condition "A.Type == 'Track' && B.memberOfFootprint('U2') && A.intersectsCourtyard('U2')")
+  (constraint clearance (min 0.2mm)))
+
+(rule "D1 TVS3300 WSON pads"
+  (condition "A.memberOfFootprint('D1') && B.memberOfFootprint('D1')")
+  (constraint clearance (min 0.15mm)))
+
+(rule "Q1 PowerPAK pads"
+  (condition "A.memberOfFootprint('Q1') || B.memberOfFootprint('Q1')")
+  (constraint clearance (min 0.2mm)))

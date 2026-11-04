@@ -486,7 +486,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "power_supply_v1.3.kicad_pro",
+    "filename": "power_supply_v1.4.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -794,18 +794,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "power_supply_v1.3.kicad_sch",
-        "name": "power_supply_v1.3",
+        "filename": "power_supply_v1.4.kicad_sch",
+        "name": "power_supply_v1.4",
         "uuid": "de152d76-5cb0-45cf-8ce2-73174b10a026"
       }
     ],
-    "used_designators": "J13",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "de152d76-5cb0-45cf-8ce2-73174b10a026",
-      "power_supply_v1.3"
+      "power_supply_v1.4"
     ],
     [
       "8a443a37-a1a0-44fa-a544-07477de75e29",

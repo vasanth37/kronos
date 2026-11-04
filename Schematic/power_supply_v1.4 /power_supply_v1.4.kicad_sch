@@ -1686,7 +1686,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_TVS"
+		(symbol "Device:D_Zener"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1709,7 +1709,7 @@
 					)
 				)
 			)
-			(property "Value" "D_TVS"
+			(property "Value" "D_Zener"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1741,7 +1741,7 @@
 					)
 				)
 			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(property "Description" "Zener diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1752,7 +1752,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "diode TVS thyrector"
+			(property "ki_keywords" "diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1774,22 +1774,10 @@
 					)
 				)
 			)
-			(symbol "D_TVS_0_1"
+			(symbol "D_Zener_0_1"
 				(polyline
 					(pts
-						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1811,12 +1799,24 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "D_TVS_1_1"
+			(symbol "D_Zener_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
-					(name "A1"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1834,7 +1834,7 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
-					(name "A2"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5424,6 +5424,12 @@
 		(uuid "028ad5c9-2c03-42d8-8d23-99f09c14b24a")
 	)
 	(junction
+		(at 39.37 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02e64da6-a52f-4e66-80df-e5080114921c")
+	)
+	(junction
 		(at 46.99 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5616,6 +5622,12 @@
 		(uuid "4fcf3ce3-5dc1-4438-8f83-3a1adf1fef93")
 	)
 	(junction
+		(at 39.37 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "532947ea-ce69-4f2f-8244-804f83df3766")
+	)
+	(junction
 		(at 109.22 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5632,12 +5644,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ab54ed0-6fd8-47ee-84fd-fe4a9b9b3073")
-	)
-	(junction
-		(at 172.72 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5da58ad5-8529-4b6e-8e6f-40d7c370649e")
 	)
 	(junction
 		(at 63.5 20.32)
@@ -5710,6 +5716,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75f4a77d-f001-4e5d-a870-b29b7955b22e")
+	)
+	(junction
+		(at 172.72 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76da431c-e835-400d-bee9-c74adbc1a7b5")
 	)
 	(junction
 		(at 149.86 39.37)
@@ -5796,12 +5808,6 @@
 		(uuid "9e445a4f-8852-425a-8189-955ba42ce46e")
 	)
 	(junction
-		(at 39.37 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9e77fcc3-6f76-4448-a928-6dc9fd83d2c5")
-	)
-	(junction
 		(at 217.17 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5866,12 +5872,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b905d2a1-6575-411e-a67a-b41bbd8455eb")
-	)
-	(junction
-		(at 39.37 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b9076a33-dad1-4726-a789-b5ba5bdf283f")
 	)
 	(junction
 		(at 69.85 99.06)
@@ -6393,7 +6393,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 115.57) (xy 179.07 115.57)
+			(xy 187.96 115.57) (xy 180.34 115.57)
 		)
 		(stroke
 			(width 0)
@@ -6643,7 +6643,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 20.32) (xy 39.37 22.86)
+			(xy 39.37 20.32) (xy 39.37 24.13)
 		)
 		(stroke
 			(width 0)
@@ -6753,7 +6753,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 115.57) (xy 179.07 127)
+			(xy 180.34 115.57) (xy 180.34 127)
 		)
 		(stroke
 			(width 0)
@@ -7653,6 +7653,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 36.83) (xy 46.99 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a4405a3-fe51-47df-bd0a-f95463560c0f")
+	)
+	(wire
+		(pts
 			(xy 203.2 50.8) (xy 203.2 53.34)
 		)
 		(stroke
@@ -8043,6 +8053,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 31.75) (xy 39.37 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "973f0d62-fa7c-4d74-a40c-0dfb009d4a0a")
+	)
+	(wire
+		(pts
 			(xy 149.86 22.86) (xy 149.86 26.67)
 		)
 		(stroke
@@ -8223,16 +8243,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 20.32) (xy 46.99 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a536d647-b0b8-49e5-aa4a-8e64ed7ce914")
-	)
-	(wire
-		(pts
 			(xy 168.91 157.48) (xy 168.91 119.38)
 		)
 		(stroke
@@ -8253,7 +8263,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 127) (xy 179.07 127)
+			(xy 172.72 127) (xy 180.34 127)
 		)
 		(stroke
 			(width 0)
@@ -8420,6 +8430,16 @@
 			(type default)
 		)
 		(uuid "b20a2c39-10ec-4fbe-84b4-ecab237fc04e")
+	)
+	(wire
+		(pts
+			(xy 35.56 20.32) (xy 39.37 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2a8dcb7-8423-4f05-864e-e045788139d3")
 	)
 	(wire
 		(pts
@@ -8693,16 +8713,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 20.32) (xy 39.37 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c10edc2d-8f74-4574-91d5-d62ddecfe7b5")
-	)
-	(wire
-		(pts
 			(xy 160.02 22.86) (xy 173.99 22.86)
 		)
 		(stroke
@@ -8760,16 +8770,6 @@
 			(type default)
 		)
 		(uuid "c54debcc-5995-4b99-a1be-b9123e81cfda")
-	)
-	(wire
-		(pts
-			(xy 26.67 36.83) (xy 39.37 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c58b4062-9382-4198-ad48-eb5fa5a48613")
 	)
 	(wire
 		(pts
@@ -9083,13 +9083,23 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 36.83) (xy 46.99 36.83)
+			(xy 26.67 36.83) (xy 39.37 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "db369a17-c1a8-48cb-a6fa-0679eb216576")
+	)
+	(wire
+		(pts
+			(xy 39.37 20.32) (xy 46.99 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc59f0dc-0f28-49bf-b046-a8c737bc9e81")
 	)
 	(wire
 		(pts
@@ -9260,16 +9270,6 @@
 			(type default)
 		)
 		(uuid "eb9ef237-0226-455b-bcc4-76aa0d10b1cc")
-	)
-	(wire
-		(pts
-			(xy 39.37 30.48) (xy 39.37 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eba78e61-6388-4f45-b485-cc06198def37")
 	)
 	(wire
 		(pts
@@ -9774,7 +9774,7 @@
 			(uuid "692b77ed-42c8-45db-b17b-1679f6900577")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C25")
 					(unit 1)
@@ -9855,7 +9855,7 @@
 			(uuid "e2f73cbd-5d36-46c7-bf5e-fe0aee828420")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C18")
 					(unit 1)
@@ -9933,7 +9933,7 @@
 			(uuid "353bc34f-a9e2-475f-b362-5e03c5c3956d")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR024")
 					(unit 1)
@@ -10010,7 +10010,7 @@
 			(uuid "84dd9988-e69b-4d5f-b8fe-8112d4889c4e")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR018")
 					(unit 1)
@@ -10087,7 +10087,7 @@
 			(uuid "debcd007-8322-4b2c-8537-a8fe98eff958")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR08")
 					(unit 1)
@@ -10164,7 +10164,7 @@
 			(uuid "d3452026-4e02-4068-8ee6-d5b60e1c93c6")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR06")
 					(unit 1)
@@ -10242,7 +10242,7 @@
 			(uuid "8aad42d2-b3cd-4507-908c-b64e96e7dff7")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR05")
 					(unit 1)
@@ -10321,7 +10321,7 @@
 			(uuid "71ff3e95-bf2f-4fbc-8af8-4bdb4fbca0c7")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_SDA1")
 					(unit 1)
@@ -10402,7 +10402,7 @@
 			(uuid "124d612f-67a2-4afc-bd15-a9a4f052050d")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "J2")
 					(unit 1)
@@ -10483,7 +10483,7 @@
 			(uuid "3896756f-6fe5-45fd-826f-2c24b6782517")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R2")
 					(unit 1)
@@ -10564,7 +10564,7 @@
 			(uuid "57770a4e-5366-40e3-be4d-459574ad60f7")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R4")
 					(unit 1)
@@ -10645,7 +10645,7 @@
 			(uuid "0394f849-6529-428c-bb2a-767acc69cee5")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "D2")
 					(unit 1)
@@ -10727,7 +10727,7 @@
 			(uuid "161b3a9e-3d04-4ebd-b91f-ac5c1793cf92")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C14")
 					(unit 1)
@@ -10808,7 +10808,7 @@
 			(uuid "4d893782-b0f2-41bd-9ddd-f8ce12b9c242")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R1")
 					(unit 1)
@@ -10889,7 +10889,7 @@
 			(uuid "e778c83c-6a6b-4e93-9095-80397b9094f9")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R7")
 					(unit 1)
@@ -10968,7 +10968,7 @@
 			(uuid "df3332ee-eb74-4945-810c-58c01ae6252f")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_GNDPWR1")
 					(unit 1)
@@ -11050,7 +11050,7 @@
 			(uuid "7a459b22-f4a3-40c1-9842-0d70cdf54c74")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C27")
 					(unit 1)
@@ -11266,7 +11266,7 @@
 			(uuid "713edb9f-2fd3-4121-a337-1bb5a21835ba")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "IC2")
 					(unit 1)
@@ -11343,7 +11343,7 @@
 			(uuid "52e53083-592b-437d-b20f-f43cdb50fc7f")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR020")
 					(unit 1)
@@ -11421,7 +11421,7 @@
 			(uuid "105a7671-bb94-4ad1-8a12-0f76984207d4")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR017")
 					(unit 1)
@@ -11500,7 +11500,7 @@
 			(uuid "23b5660f-c418-4bd5-a234-c472b9ea8791")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "F1")
 					(unit 1)
@@ -11577,7 +11577,7 @@
 			(uuid "41f776f0-ae90-4fe3-bef8-4f2425931646")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR027")
 					(unit 1)
@@ -11658,7 +11658,7 @@
 			(uuid "8cbbb8b4-057e-4292-a1f8-571a5b6acca6")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C30")
 					(unit 1)
@@ -11748,7 +11748,7 @@
 			(uuid "0037625d-9b74-440f-8102-c1d2fae356de")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "U3")
 					(unit 1)
@@ -11828,7 +11828,7 @@
 			(uuid "e6d4884c-9bc8-4c4a-a5f4-20932cb5931e")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "NT1")
 					(unit 1)
@@ -11907,7 +11907,7 @@
 			(uuid "84212543-717b-4771-98ec-4a0ef76ac5e6")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_SW1")
 					(unit 1)
@@ -11989,7 +11989,7 @@
 			(uuid "3f32b6a3-d330-405c-90fb-122212d01d66")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C12")
 					(unit 1)
@@ -12070,7 +12070,7 @@
 			(uuid "86b92c30-df4f-4de4-b56c-28b6661331fe")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C10")
 					(unit 1)
@@ -12151,7 +12151,7 @@
 			(uuid "4c0c433d-8821-447a-99ef-cecd05f54a04")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C17")
 					(unit 1)
@@ -12232,7 +12232,7 @@
 			(uuid "220305f9-ad05-4d81-98d3-11cd9f09fd17")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C23")
 					(unit 1)
@@ -12313,7 +12313,7 @@
 			(uuid "38daad4f-6a06-4039-b0de-e932f3b8d2de")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R6")
 					(unit 1)
@@ -12390,7 +12390,7 @@
 			(uuid "c6406a2c-db46-4b1f-83c4-11ea281fff63")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR012")
 					(unit 1)
@@ -12468,7 +12468,7 @@
 			(uuid "612cc261-eb6b-4241-b35d-bfd657ea748d")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#FLG05")
 					(unit 1)
@@ -12545,7 +12545,7 @@
 			(uuid "811eb230-3f5f-430a-9fed-6b4358103fce")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR02")
 					(unit 1)
@@ -12624,7 +12624,7 @@
 			(uuid "785c6854-28bf-4df0-8fed-f67d42eaa3b0")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_ALERT1")
 					(unit 1)
@@ -12702,7 +12702,7 @@
 			(uuid "b854b11e-8591-4b20-a9e6-c8644f317559")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR028")
 					(unit 1)
@@ -12783,7 +12783,7 @@
 			(uuid "aa0ea180-86f3-4e63-82d1-1f1c2298fb55")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C9")
 					(unit 1)
@@ -12862,7 +12862,7 @@
 			(uuid "6c44c2d8-6932-48ce-9541-ebdfe690075a")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_INFET1")
 					(unit 1)
@@ -12943,7 +12943,7 @@
 			(uuid "8a38f2cd-e20b-4bfd-87bb-c36804610601")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "D3")
 					(unit 1)
@@ -13020,7 +13020,7 @@
 			(uuid "50b9dcb5-296a-42f6-977a-8ef7eaceca8e")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#FLG06")
 					(unit 1)
@@ -13098,7 +13098,7 @@
 			(uuid "e2f5d393-da16-42a1-a02e-538d147240ae")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#FLG04")
 					(unit 1)
@@ -13177,7 +13177,7 @@
 			(uuid "dc1c627b-fec9-4591-9362-c7563b75e47d")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_+3.3V1")
 					(unit 1)
@@ -13259,7 +13259,7 @@
 			(uuid "6b969e70-13bf-4ee5-8531-e0c570506c61")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C6")
 					(unit 1)
@@ -13353,7 +13353,7 @@
 			(uuid "3f076d00-837b-41bd-b77a-6553d4dd8b9f")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "U1")
 					(unit 1)
@@ -13545,7 +13545,7 @@
 			(uuid "954e3156-691d-4c32-8850-a4d13a3e56c1")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "U2")
 					(unit 1)
@@ -13626,9 +13626,90 @@
 			(uuid "676a6b74-8a06-45cd-b0ec-9abdb0d975ee")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 39.37 27.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93e6b97b-0b18-45f1-af63-e3dec32d75a7")
+		(property "Reference" "D1"
+			(at 33.02 27.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMBJ28A"
+			(at 30.48 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMC_Handsoldering"
+			(at 39.37 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 39.37 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1a839089-010b-4621-b8db-2240c1ba2328")
+		)
+		(pin "1"
+			(uuid "403f41e3-f1ac-47b6-a00d-3a76095b5bae")
+		)
+		(instances
+			(project "power_supply_v1.4"
+				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -13646,7 +13727,7 @@
 		(dnp no)
 		(uuid "95280158-39fe-45e2-97cb-ab145da5c7d0")
 		(property "Reference" "R10"
-			(at 176.53 105.41 0)
+			(at 176.53 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13655,8 +13736,8 @@
 				)
 			)
 		)
-		(property "Value" "2.5m"
-			(at 176.53 107.95 0)
+		(property "Value" "2.5 mΩ 1% 3 W  WSR32L500FEA"
+			(at 180.34 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13705,7 +13786,7 @@
 			(uuid "a2b5aef8-4166-40a8-a5f5-2e9ecb7dd2af")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R10")
 					(unit 1)
@@ -13787,7 +13868,7 @@
 			(uuid "d07b9a31-96cd-41b1-bb76-91c5dfe164fa")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C24")
 					(unit 1)
@@ -13868,7 +13949,7 @@
 			(uuid "537064d3-2854-4870-bef0-c1e1e10db781")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C20")
 					(unit 1)
@@ -13897,7 +13978,7 @@
 				)
 			)
 		)
-		(property "Value" "2m"
+		(property "Value" "2.5m"
 			(at 191.77 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13947,7 +14028,7 @@
 			(uuid "fe56bbdf-6bf7-4ddd-b5cf-7d7afac47675")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R11")
 					(unit 1)
@@ -13977,7 +14058,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.22u"
+		(property "Value" "2.2n"
 			(at 48.26 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14028,7 +14109,7 @@
 			(uuid "c63aaaea-6332-4f18-bca5-4a8b21afc1b9")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C3")
 					(unit 1)
@@ -14107,7 +14188,7 @@
 			(uuid "565f063c-93cb-45ae-a23c-cc52bcd28c03")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "L2")
 					(unit 1)
@@ -14188,7 +14269,7 @@
 			(uuid "12d0e82d-2960-4952-afe1-b2074dd49575")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C5")
 					(unit 1)
@@ -14265,7 +14346,7 @@
 			(uuid "5364d054-e881-45dc-9f1a-c72d26279542")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR010")
 					(unit 1)
@@ -14342,7 +14423,7 @@
 			(uuid "9d3d83de-6371-41e6-93de-16ffb1dda865")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR021")
 					(unit 1)
@@ -14420,7 +14501,7 @@
 			(uuid "4cf36cea-023f-49d2-8c14-d1b660da5528")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR026")
 					(unit 1)
@@ -14501,7 +14582,7 @@
 			(uuid "7a212f96-4162-4809-a7c4-e37b9a0e76e3")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C29")
 					(unit 1)
@@ -14578,7 +14659,7 @@
 			(uuid "1c0ae0d6-c3d7-4097-8924-7bbfc71e98ae")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR07")
 					(unit 1)
@@ -14659,7 +14740,7 @@
 			(uuid "d4581764-6a21-462c-b478-41887c538e31")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C15")
 					(unit 1)
@@ -14740,7 +14821,7 @@
 			(uuid "c0d3ffbc-045c-46c3-8a8e-afaeab98e485")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C8")
 					(unit 1)
@@ -14817,7 +14898,7 @@
 			(uuid "ed07d22d-e9bd-41cb-8bc0-df873d3b4346")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR03")
 					(unit 1)
@@ -15033,7 +15114,7 @@
 			(uuid "1712a0d1-b847-46ae-987d-5c1f0ed5aa03")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "IC1")
 					(unit 1)
@@ -15112,7 +15193,7 @@
 			(uuid "8b41b61d-113a-4be3-a65c-cefe96db6e28")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C7")
 					(unit 1)
@@ -15190,7 +15271,7 @@
 			(uuid "831aa4f2-c330-4402-9798-93d6aa300c26")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR025")
 					(unit 1)
@@ -15269,7 +15350,7 @@
 			(uuid "87c1fd6b-d8c7-44cb-851c-6b1d39a8aab2")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_SYS1")
 					(unit 1)
@@ -15346,7 +15427,7 @@
 			(uuid "0b51c5e2-7483-4ca9-8746-55ffc21563f5")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR019")
 					(unit 1)
@@ -15423,7 +15504,7 @@
 			(uuid "6e36b429-ad2c-4918-936a-7f09a3d7740d")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR011")
 					(unit 1)
@@ -15504,7 +15585,7 @@
 			(uuid "fbbffb04-2d04-4edc-9f68-a4baaba8d76e")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C22")
 					(unit 1)
@@ -15585,7 +15666,7 @@
 			(uuid "c87b8418-9aaa-4c15-bddb-f314a8b57e1b")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C13")
 					(unit 1)
@@ -15666,7 +15747,7 @@
 			(uuid "2e3a5ead-ae7a-410f-bde3-b755fc1dec44")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R8")
 					(unit 1)
@@ -15743,7 +15824,7 @@
 			(uuid "2e5a17b0-80d1-48db-835d-15c965d5bdf6")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR04")
 					(unit 1)
@@ -15822,7 +15903,7 @@
 			(uuid "5d001434-9067-424c-97be-4a3a1ecd976c")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C21")
 					(unit 1)
@@ -15903,7 +15984,7 @@
 			(uuid "2a7b821d-f6a8-4bea-b0e4-6f9a8e8112fa")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C4")
 					(unit 1)
@@ -15984,7 +16065,7 @@
 			(uuid "89452cb5-c72e-4cf6-a380-eca0d2509271")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R3")
 					(unit 1)
@@ -16061,7 +16142,7 @@
 			(uuid "ede947ae-63c5-4387-a457-f0ac1e2266b8")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR014")
 					(unit 1)
@@ -16139,7 +16220,7 @@
 			(uuid "c7fd815d-a2fa-4322-8512-3db20b79b45d")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR013")
 					(unit 1)
@@ -16216,7 +16297,7 @@
 			(uuid "e0ee786b-cc38-4824-b70a-18e1ce46a6c1")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR09")
 					(unit 1)
@@ -16295,7 +16376,7 @@
 			(uuid "9cc3985c-338f-41e2-8f8e-5219b4d076d9")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_+5V1")
 					(unit 1)
@@ -16372,7 +16453,7 @@
 			(uuid "e8a6dc39-b34b-4399-a4db-36c4c68baaa6")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR016")
 					(unit 1)
@@ -16451,7 +16532,7 @@
 			(uuid "b52443c9-8831-4f6b-ba0a-75b9ab1a4ca4")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_SCL1")
 					(unit 1)
@@ -16530,7 +16611,7 @@
 			(uuid "c528766b-5a1c-49ea-83d9-f7f5fd29cd97")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "J1")
 					(unit 1)
@@ -16611,7 +16692,7 @@
 			(uuid "cb7bb84e-f414-4920-ab16-d3b960c3f0ef")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C31")
 					(unit 1)
@@ -16689,7 +16770,7 @@
 			(uuid "fa322450-9daf-44a9-8f5a-99078a9a131d")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#FLG03")
 					(unit 1)
@@ -16770,7 +16851,7 @@
 			(uuid "3e414806-367e-4c1a-82ca-e4fa5041fc32")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C16")
 					(unit 1)
@@ -16864,7 +16945,7 @@
 			(uuid "e85d9d1b-4e8e-4592-950c-adebf10777ea")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "Q2")
 					(unit 1)
@@ -16942,7 +17023,7 @@
 			(uuid "142b483f-a088-4806-931d-0636cba64ae6")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR023")
 					(unit 1)
@@ -17035,90 +17116,9 @@
 			(uuid "39b5ee8f-d280-4988-a122-1fcb27cb975c")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "Q3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 39.37 26.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9ec9c46-8014-42fb-91bf-855dee17b780")
-		(property "Reference" "D1"
-			(at 34.29 29.21 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SMBJ33CA"
-			(at 29.21 31.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 39.37 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 39.37 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7c9e8a91-9dc5-4ffb-9b99-b96c34d2b742")
-		)
-		(pin "1"
-			(uuid "940a9833-de18-4c3e-bb02-adc61d80e081")
-		)
-		(instances
-			(project "power_supply_v1.3"
-				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
-					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -17136,7 +17136,7 @@
 		(dnp no)
 		(uuid "ea7d0005-22ef-4cb8-ab55-6a5141424a69")
 		(property "Reference" "L1"
-			(at 184.15 138.43 0)
+			(at 185.42 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17145,8 +17145,8 @@
 				)
 			)
 		)
-		(property "Value" "10uH"
-			(at 184.15 135.89 0)
+		(property "Value" "10uH XAL1350"
+			(at 180.34 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17155,7 +17155,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_12x12mm_H8mm"
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL1350-XXX"
 			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -17166,7 +17166,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/getmedia/dd74e670-e705-456a-9a69-585fe02eaf3c/xal1010.pdf"
 			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -17177,7 +17177,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Coilcraft XAL1010-103 Inductor"
 			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -17195,7 +17195,7 @@
 			(uuid "38fc1b3d-3c49-4e19-9f24-48144ca8aa4f")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "L1")
 					(unit 1)
@@ -17277,7 +17277,7 @@
 			(uuid "3add25be-a443-4699-9ae1-ccfbb31d1763")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C26")
 					(unit 1)
@@ -17354,7 +17354,7 @@
 			(uuid "f0623581-3914-4841-ae5b-7bef0a95f3c4")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR015")
 					(unit 1)
@@ -17431,7 +17431,7 @@
 			(uuid "71957f9b-1705-4205-96d2-b89d55430ac6")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#FLG01")
 					(unit 1)
@@ -17521,7 +17521,7 @@
 			(uuid "0955b324-b0f3-422d-9eff-280c1cb8c03e")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "U4")
 					(unit 1)
@@ -17598,7 +17598,7 @@
 			(uuid "338a7e29-503c-4c8c-ae8a-37a39b36cfa4")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR022")
 					(unit 1)
@@ -17677,7 +17677,7 @@
 			(uuid "64d4a085-a7b1-452f-b6cb-b08cb1900f8b")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_PWR1")
 					(unit 1)
@@ -17913,7 +17913,7 @@
 			(uuid "1260ccce-7870-45a3-b0dc-84cc83c1c140")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "Q1")
 					(unit 1)
@@ -17992,7 +17992,7 @@
 			(uuid "6d7f3a73-cf50-41a6-90aa-e3ccde1d3cd5")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#FLG02")
 					(unit 1)
@@ -18073,7 +18073,7 @@
 			(uuid "c2bb2eb7-e4ce-490d-a452-439b12e527e2")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R5")
 					(unit 1)
@@ -18154,7 +18154,7 @@
 			(uuid "4d6d67d3-e79f-45e5-8516-c97797f3117f")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C11")
 					(unit 1)
@@ -18235,7 +18235,7 @@
 			(uuid "abf2e73f-3e96-49ae-b116-8fe8b085d182")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "R9")
 					(unit 1)
@@ -18312,7 +18312,7 @@
 			(uuid "4812fdac-d250-4653-b9de-74df728027ab")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "#PWR01")
 					(unit 1)
@@ -18393,7 +18393,7 @@
 			(uuid "c90a8c93-2576-45a0-9705-15530d3891e7")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C19")
 					(unit 1)
@@ -18474,7 +18474,7 @@
 			(uuid "9a74474d-6da5-4e42-86f7-3720062f73aa")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C2")
 					(unit 1)
@@ -18555,7 +18555,7 @@
 			(uuid "2e19b573-a72f-4ab1-a82a-ab63bd5a2377")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "C28")
 					(unit 1)
@@ -18634,7 +18634,7 @@
 			(uuid "da68963a-6a4c-4f57-bcd3-2604156f9017")
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(reference "TP_GNDS1")
 					(unit 1)
@@ -18681,7 +18681,7 @@
 			)
 		)
 		(instances
-			(project "power_supply_v1.3"
+			(project "power_supply_v1.4"
 				(path "/de152d76-5cb0-45cf-8ce2-73174b10a026"
 					(page "2")
 				)
